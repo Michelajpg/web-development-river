@@ -5,12 +5,16 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Titolo della Pagina</title>
     <link rel="stylesheet" href="styles/main.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css"
+    />
   </head>
   <body>
-    <header>
-      <div class="logo">Logo</div>
+    <header class="header">
+      <div class="header_logo">Logo</div>
       <nav>
-        <ul>
+        <ul class="header_menu">
           <li><a href="#">Home</a></li>
           <li><a href="#">Chi siamo</a></li>
           <li><a href="#">Servizi</a></li>
@@ -18,7 +22,6 @@
         </ul>
       </nav>
     </header>
-
     <main>
       <section>
         <h1>Titolo H1</h1>
@@ -29,9 +32,28 @@
         <h6>Titolo H6</h6>
       </section>
     </main>
-
-    <footer>
-      <p>Testo di esempio nel footer.</p>
+    <footer class="footer">
+      <div class="footer-logo">Logo Footer</div>
+      <nav>
+        <ul class="footer-menu">
+          <li><a href="#">Privacy</a></li>
+          <li><a href="#">Termini</a></li>
+          <li><a href="#">Assistenza</a></li>
+        </ul>
+      </nav>
+      <div>
+        <ul class="footer-menu">
+          <li>
+            <a href="#"> <i class="bi bi-facebook"></i> FB</a>
+          </li>
+          <li>
+            <a href="#"> <i class="bi bi-instagram"></i> IG </a>
+          </li>
+          <li>
+            <a href="#"> <i class="bi bi-telegram"></i> TG</a>
+          </li>
+        </ul>
+      </div>
     </footer>
   </body>
 </html>

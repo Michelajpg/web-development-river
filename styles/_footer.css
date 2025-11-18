@@ -1,0 +1,24 @@
+.footer {
+  background-color: black;
+  color: white; /*testo bianco*/
+  padding: 26px;
+  margin: 20px;
+  display: flex;
+  justify-content: space-between; /*logo a sinistra + menu a destra*/
+  align-items: center; /*allinea verticalmente al centro*/
+}
+
+.footer_logo {
+  font-weight: bold; /*font testo del logo*/
+}
+.footer-menu {
+  list-style: none; /* rimuove i pallini */
+  display: flex; /* allinea orizzontalmente gli <li> */
+  gap: 20px; /* spazio tra le voci del menu */
+  margin: 0;
+  padding: o;
+}
+.footer a {
+  color: white; /*link bianchi*/
+  text-decoration: none; /*per togliere la sottolineatura*/
+}

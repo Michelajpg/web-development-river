@@ -1,7 +1,21 @@
 header {
-  background-color: aqua;
+  background-color: white;
+  border-bottom: 1px solid #ccc; /*bordo inferiore grigio*/
   padding: 26px;
   margin: 20px;
   display: flex;
-  justify-content: space-between;
+  justify-content: space-between; /*logo a sinistra + menu a destra*/
+  align-items: center; /*allinea verticalmente al centro*/
+}
+
+.header_logo {
+  font-weight: bold; /*font testo del logo*/
+}
+
+.header_menu {
+  list-style: none; /* rimuove i pallini */
+  display: flex; /* allinea orizzontalmente gli <li> */
+  gap: 20px; /* spazio tra le voci del menu */
+  margin: 0;
+  padding: 0;
 }
